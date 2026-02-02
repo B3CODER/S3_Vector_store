@@ -1,0 +1,7 @@
+# Amazon S3 Vectors Test Requirements
+# Make sure to use the latest boto3 version for S3 Vectors support
+
+boto3>=1.35.0
+botocore>=1.35.0
+python-dotenv>=1.0.0
+voyageai>=0.2.0
